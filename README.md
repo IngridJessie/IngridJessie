@@ -1,16 +1,13 @@
-## Hi there 👋
+<!-- profile:generated -->
+# Hi, I'm IngridJessie
 
-<!--
-**IngridJessie/IngridJessie** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend developer working mostly in IngridJessie.
 
-Here are some ideas to get you started:
+### Currently working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- auto created at 2026-05-15T04:50:14+08:00
+
+<img src="https://github-readme-stats.vercel.app/api?username=IngridJessie&show_icons=true&hide_title=true&theme=gruvbox" height="150" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=IngridJessie&theme=gruvbox" />
+
